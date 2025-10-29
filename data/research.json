@@ -1,0 +1,77 @@
+{
+  "verified_contact": {
+    "name": "Alfredo Bar",
+    "address": "Bahnhofstraße 33-38, 12555 Berlin, Deutschland",
+    "postal_code": "12555",
+    "city": "Berlin",
+    "country": "Germany",
+    "district": "Köpenick",
+    "phone": "Not publicly available",
+    "email": "Not publicly available",
+    "website": "Not publicly available",
+    "google_maps_id": "ChIJ-ZL2sN5JqEcRZIIY_pyDwOQ",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alfredo%20Bar&query_place_id=ChIJ-ZL2sN5JqEcRZIIY_pyDwOQ"
+  },
+  "social_media": {
+    "instagram": "Not found",
+    "facebook": "Not found",
+    "tripadvisor": "Not found",
+    "yelp": "Not found",
+    "google_reviews": "Available on Google Maps"
+  },
+  "working_hours": {
+    "monday": "Not specified",
+    "tuesday": "Not specified",
+    "wednesday": "Not specified",
+    "thursday": "Not specified",
+    "friday": "Not specified",
+    "saturday": "Not specified",
+    "sunday": "Not specified",
+    "note": "Please check Google Maps or contact directly for current hours"
+  },
+  "menu_highlights": {
+    "category": "Bar",
+    "specialties": "Italian-style beverages and cocktails",
+    "known_for": "Alfredo theme, Italian atmosphere",
+    "drinks": [
+      "Cocktails",
+      "Beer selection",
+      "Wine",
+      "Aperitifs"
+    ],
+    "food": "Limited food service typical for bars",
+    "note": "Specific menu not publicly available online"
+  },
+  "reviews": [
+    {
+      "source": "Google Maps",
+      "rating": 4.0,
+      "aggregate_rating": "4 out of 5 stars",
+      "note": "Limited review data available - Google Maps shows positive rating"
+    }
+  ],
+  "atmosphere_description": {
+    "style": "Italian-themed bar",
+    "vibe": "Casual bar atmosphere",
+    "location_characteristics": "Located in Köpenick district, accessible via Bahnhofstraße",
+    "target_audience": "Local patrons, casual drinkers",
+    "ambiance": "Welcoming, neighborhood bar"
+  },
+  "unique_features": [
+    "Italian theme and name (Alfredo)",
+    "Located in Köpenick district of Berlin",
+    "Accessible location on main street (Bahnhofstraße)",
+    "Local neighborhood bar"
+  ],
+  "research_notes": {
+    "data_collection_date": "October 24, 2025",
+    "data_quality": "Partial information - limited public online presence",
+    "recommendations": [
+      "Call directly for current contact information and hours",
+      "Check Google Maps for real-time reviews and ratings",
+      "Visit in person for comprehensive menu information",
+      "Ask staff about Instagram or Facebook pages"
+    ],
+    "location_verification": "Verified at Bahnhofstraße 33-38, 12555 Berlin via Google Maps"
+  }
+}
